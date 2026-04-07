@@ -1,0 +1,13 @@
+{
+  "baseUrl": "https://droplinx.lovable.app",
+  "users": {
+    "valid": {
+      "email": "your-email-here@gmail.com",
+      "password": "your-password-here"
+    },
+    "invalid": {
+      "email": "fake@nowhere.com",
+      "password": "wrongpass"
+    }
+  }
+}

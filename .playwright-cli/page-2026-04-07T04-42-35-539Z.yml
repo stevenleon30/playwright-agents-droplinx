@@ -1,0 +1,121 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - button "DropLinx DropLinx" [ref=e5] [cursor=pointer]:
+        - img "DropLinx" [ref=e6]
+        - generic [ref=e7]: DropLinx
+      - generic [ref=e8]:
+        - button "Toggle theme" [ref=e9] [cursor=pointer]:
+          - img [ref=e10]
+        - button "Sign In" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+          - generic [ref=e16]: Sign In
+    - main [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading "Turn any post into a course in seconds" [level=1] [ref=e20]
+          - paragraph [ref=e21]: Paste a link from LinkedIn, X, Instagram, Threads, TikTok, YouTube or Reddit and get instant structured learning.
+          - generic [ref=e22]: 🚀 Currently in Beta — Free & Unlimited
+        - generic [ref=e26]:
+          - img [ref=e27]
+          - textbox "Paste a link to learn from it instantly…" [ref=e30]: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+          - button "Go" [active] [ref=e31] [cursor=pointer]
+        - generic [ref=e132]:
+          - paragraph [ref=e133]: "Choose your learning format:"
+          - generic [ref=e134]:
+            - button "5-Minute Mini Course Structured learning with sections, comments & takeaways" [ref=e135] [cursor=pointer]:
+              - generic [ref=e136]:
+                - img [ref=e138]
+                - heading "5-Minute Mini Course" [level=3] [ref=e141]
+              - paragraph [ref=e142]: Structured learning with sections, comments & takeaways
+            - button "Super Summary Fast, punchy overview in under 250 characters" [ref=e143] [cursor=pointer]:
+              - generic [ref=e144]:
+                - img [ref=e146]
+                - heading "Super Summary" [level=3] [ref=e148]
+              - paragraph [ref=e149]: Fast, punchy overview in under 250 characters
+        - generic [ref=e32]:
+          - generic [ref=e33]: LinkedIn
+          - generic [ref=e34]: X / Twitter
+          - generic [ref=e35]: Instagram
+          - generic [ref=e36]: Threads
+          - generic [ref=e37]: TikTok
+          - generic [ref=e38]: YouTube
+          - generic [ref=e39]: Reddit
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - img [ref=e43]
+            - heading "Content Library" [level=2] [ref=e45]
+          - generic [ref=e46]:
+            - img
+            - textbox "Search content..." [ref=e47]
+        - generic [ref=e48]:
+          - button "LinkedIn EDU" [ref=e49] [cursor=pointer]:
+            - img [ref=e50]
+            - text: LinkedIn EDU
+          - button "X/Twitter EDU" [ref=e54] [cursor=pointer]:
+            - img [ref=e55]
+            - text: X/Twitter EDU
+          - button "Instagram EDU" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - text: Instagram EDU
+          - button "Threads EDU" [ref=e61] [cursor=pointer]:
+            - img [ref=e62]
+            - text: Threads EDU
+          - button "TikTok EDU" [ref=e65] [cursor=pointer]:
+            - img [ref=e66]
+            - text: TikTok EDU
+          - button "YouTube EDU" [ref=e70] [cursor=pointer]:
+            - img [ref=e71]
+            - text: YouTube EDU
+          - button "Reddit EDU" [ref=e74] [cursor=pointer]:
+            - img [ref=e75]
+            - text: Reddit EDU
+          - button "Quick Summaries" [ref=e78] [cursor=pointer]:
+            - img [ref=e79]
+            - text: Quick Summaries
+        - generic [ref=e84]:
+          - 'button "🎓 Mini Course Unlocking Web3 Gaming Success: The Brycent Blueprint 4/5/2026" [ref=e85] [cursor=pointer]':
+            - generic [ref=e86]:
+              - generic [ref=e87]:
+                - text: 🎓 Mini Course
+                - 'heading "Unlocking Web3 Gaming Success: The Brycent Blueprint" [level=3] [ref=e88]'
+                - paragraph [ref=e89]: 4/5/2026
+              - img [ref=e91]
+          - 'button "🎓 Mini Course Gary Vee’s Perspective: The Secret to Long-Term Happiness 4/5/2026" [ref=e93] [cursor=pointer]':
+            - generic [ref=e94]:
+              - generic [ref=e95]:
+                - text: 🎓 Mini Course
+                - 'heading "Gary Vee’s Perspective: The Secret to Long-Term Happiness" [level=3] [ref=e96]'
+                - paragraph [ref=e97]: 4/5/2026
+              - img [ref=e99]
+          - 'button "🎓 Mini Course Social Media Marketing Mastery: Converting Likes to Loyalty 4/4/2026" [ref=e101] [cursor=pointer]':
+            - generic [ref=e102]:
+              - generic [ref=e103]:
+                - text: 🎓 Mini Course
+                - 'heading "Social Media Marketing Mastery: Converting Likes to Loyalty" [level=3] [ref=e104]'
+                - paragraph [ref=e105]: 4/4/2026
+              - img [ref=e107]
+          - 'button "🎓 Mini Course Macro Patience, Micro Speed: The GaryVee Success Framework 4/4/2026" [ref=e109] [cursor=pointer]':
+            - generic [ref=e110]:
+              - generic [ref=e111]:
+                - text: 🎓 Mini Course
+                - 'heading "Macro Patience, Micro Speed: The GaryVee Success Framework" [level=3] [ref=e112]'
+                - paragraph [ref=e113]: 4/4/2026
+              - img [ref=e115]
+          - button "🎓 Mini Course Gary Vee’s Practical Guide to Entrepreneurship 4/4/2026" [ref=e117] [cursor=pointer]:
+            - generic [ref=e118]:
+              - generic [ref=e119]:
+                - text: 🎓 Mini Course
+                - heading "Gary Vee’s Practical Guide to Entrepreneurship" [level=3] [ref=e120]
+                - paragraph [ref=e121]: 4/4/2026
+              - img [ref=e123]
+        - generic [ref=e125]:
+          - generic [ref=e126]:
+            - img [ref=e127]
+            - heading "Create your own courses" [level=3] [ref=e129]
+          - paragraph [ref=e130]: Sign up free to turn any social media post into a mini course or summary — and save them to your personal library.
+          - button "Sign Up Free →" [ref=e131] [cursor=pointer]

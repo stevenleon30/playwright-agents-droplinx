@@ -1,0 +1,22 @@
+Test Results — droplinx.lovable.app
+Date: April 7, 2026
+
+# | Test                              | Result | Notes
+1  | Landing page loads                | PASS   | Title, hero, platform badges, content library all render
+2  | URL input + Go button             | PASS   | Go enables after valid URL; format picker appears
+3  | Format picker — 5-Minute Mini     | PASS   | Selection activates button; Generate Mini Course appears
+4  | Unauthenticated generation        | PASS   | Redirected to /auth with toast
+5  | Invalid login                     | PASS   | Toast shown; stays on /auth
+6  | Valid login                       | PASS   | Redirected to / with Welcome back toast
+7  | Mini Course generation            | PASS   | Full course generated: 5 sections, top comments, takeaways
+8  | Copy button                       | PASS   | Copied to clipboard toast shown
+9  | YouTube EDU category filter       | PASS   | Library filtered to YouTube-sourced courses only
+10 | Content library search            | PASS   | Search works; returns No results found correctly
+11 | Course card navigation            | PASS   | Clicking card opens course detail view
+12 | Super Summary generation          | PASS   | BBC News article summary with title, excerpt, tags
+13 | Theme toggle                      | PASS   | Toggles light/dark mode
+14 | Sign Out                          | PASS   | Returns to unauthenticated state
+
+Total: 14/14 PASS
+Observation: Progress bar percentage (27-85%) persists on revisit — investigate async save timing
+Screenshots: 01-landing-page.png through 12-signed-out.png

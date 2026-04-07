@@ -1,0 +1,108 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - button "DropLinx DropLinx" [ref=e5] [cursor=pointer]:
+        - img "DropLinx" [ref=e6]
+        - generic [ref=e7]: DropLinx
+      - generic [ref=e8]:
+        - button "Toggle theme" [ref=e9] [cursor=pointer]:
+          - img [ref=e519]
+        - button "Sign In" [active] [ref=e525] [cursor=pointer]:
+          - img [ref=e526]
+          - generic [ref=e16]: Sign In
+    - main [ref=e17]:
+      - generic [ref=e315]:
+        - generic [ref=e316]:
+          - heading "Turn any post into a course in seconds" [level=1] [ref=e317]
+          - paragraph [ref=e318]: Paste a link from LinkedIn, X, Instagram, Threads, TikTok, YouTube or Reddit and get instant structured learning.
+          - generic [ref=e319]: 🚀 Currently in Beta — Free & Unlimited
+        - generic [ref=e323]:
+          - img [ref=e324]
+          - textbox "Paste a link to learn from it instantly…" [ref=e327]
+          - button "Go" [disabled] [ref=e328]
+        - generic [ref=e329]:
+          - generic [ref=e330]: LinkedIn
+          - generic [ref=e331]: X / Twitter
+          - generic [ref=e332]: Instagram
+          - generic [ref=e333]: Threads
+          - generic [ref=e334]: TikTok
+          - generic [ref=e335]: YouTube
+          - generic [ref=e336]: Reddit
+      - generic [ref=e337]:
+        - generic [ref=e338]:
+          - generic [ref=e339]:
+            - img [ref=e340]
+            - heading "Content Library" [level=2] [ref=e342]
+          - generic [ref=e343]:
+            - img
+            - textbox "Search content..." [ref=e344]
+        - generic [ref=e345]:
+          - button "LinkedIn EDU" [ref=e346] [cursor=pointer]:
+            - img [ref=e347]
+            - text: LinkedIn EDU
+          - button "X/Twitter EDU" [ref=e351] [cursor=pointer]:
+            - img [ref=e352]
+            - text: X/Twitter EDU
+          - button "Instagram EDU" [ref=e354] [cursor=pointer]:
+            - img [ref=e355]
+            - text: Instagram EDU
+          - button "Threads EDU" [ref=e358] [cursor=pointer]:
+            - img [ref=e359]
+            - text: Threads EDU
+          - button "TikTok EDU" [ref=e362] [cursor=pointer]:
+            - img [ref=e363]
+            - text: TikTok EDU
+          - button "YouTube EDU" [ref=e367] [cursor=pointer]:
+            - img [ref=e368]
+            - text: YouTube EDU
+          - button "Reddit EDU" [ref=e371] [cursor=pointer]:
+            - img [ref=e372]
+            - text: Reddit EDU
+          - button "Quick Summaries" [ref=e375] [cursor=pointer]:
+            - img [ref=e376]
+            - text: Quick Summaries
+        - generic [ref=e529]:
+          - 'button "🎓 Mini Course Unlocking Web3 Gaming Success: The Brycent Blueprint 4/5/2026" [ref=e530] [cursor=pointer]':
+            - generic [ref=e531]:
+              - generic [ref=e532]:
+                - text: 🎓 Mini Course
+                - 'heading "Unlocking Web3 Gaming Success: The Brycent Blueprint" [level=3] [ref=e533]'
+                - paragraph [ref=e534]: 4/5/2026
+              - img [ref=e536]
+          - 'button "🎓 Mini Course Gary Vee’s Perspective: The Secret to Long-Term Happiness 4/5/2026" [ref=e538] [cursor=pointer]':
+            - generic [ref=e539]:
+              - generic [ref=e540]:
+                - text: 🎓 Mini Course
+                - 'heading "Gary Vee’s Perspective: The Secret to Long-Term Happiness" [level=3] [ref=e541]'
+                - paragraph [ref=e542]: 4/5/2026
+              - img [ref=e544]
+          - 'button "🎓 Mini Course Social Media Marketing Mastery: Converting Likes to Loyalty 4/4/2026" [ref=e546] [cursor=pointer]':
+            - generic [ref=e547]:
+              - generic [ref=e548]:
+                - text: 🎓 Mini Course
+                - 'heading "Social Media Marketing Mastery: Converting Likes to Loyalty" [level=3] [ref=e549]'
+                - paragraph [ref=e550]: 4/4/2026
+              - img [ref=e552]
+          - 'button "🎓 Mini Course Macro Patience, Micro Speed: The GaryVee Success Framework 4/4/2026" [ref=e554] [cursor=pointer]':
+            - generic [ref=e555]:
+              - generic [ref=e556]:
+                - text: 🎓 Mini Course
+                - 'heading "Macro Patience, Micro Speed: The GaryVee Success Framework" [level=3] [ref=e557]'
+                - paragraph [ref=e558]: 4/4/2026
+              - img [ref=e560]
+          - button "🎓 Mini Course Gary Vee’s Practical Guide to Entrepreneurship 4/4/2026" [ref=e562] [cursor=pointer]:
+            - generic [ref=e563]:
+              - generic [ref=e564]:
+                - text: 🎓 Mini Course
+                - heading "Gary Vee’s Practical Guide to Entrepreneurship" [level=3] [ref=e565]
+                - paragraph [ref=e566]: 4/4/2026
+              - img [ref=e568]
+        - generic [ref=e570]:
+          - generic [ref=e571]:
+            - img [ref=e572]
+            - heading "Create your own courses" [level=3] [ref=e574]
+          - paragraph [ref=e575]: Sign up free to turn any social media post into a mini course or summary — and save them to your personal library.
+          - button "Sign Up Free →" [ref=e576] [cursor=pointer]

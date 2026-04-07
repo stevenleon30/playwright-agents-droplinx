@@ -1,0 +1,66 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - button "DropLinx DropLinx" [ref=e5] [cursor=pointer]:
+        - img "DropLinx" [ref=e6]
+        - generic [ref=e7]: DropLinx
+      - generic [ref=e8]:
+        - button "Toggle theme" [ref=e9] [cursor=pointer]:
+          - img [ref=e10]
+        - button "Sign In" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+          - generic [ref=e16]: Sign In
+    - main [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading "Turn any post into a course in seconds" [level=1] [ref=e20]
+          - paragraph [ref=e21]: Paste a link from LinkedIn, X, Instagram, Threads, TikTok, YouTube or Reddit and get instant structured learning.
+          - generic [ref=e22]: 🚀 Currently in Beta — Free & Unlimited
+        - generic [ref=e26]:
+          - img [ref=e27]
+          - textbox "Paste a link to learn from it instantly…" [ref=e30]
+          - button "Go" [disabled] [ref=e31]
+        - generic [ref=e32]:
+          - generic [ref=e33]: LinkedIn
+          - generic [ref=e34]: X / Twitter
+          - generic [ref=e35]: Instagram
+          - generic [ref=e36]: Threads
+          - generic [ref=e37]: TikTok
+          - generic [ref=e38]: YouTube
+          - generic [ref=e39]: Reddit
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - img [ref=e43]
+            - heading "Content Library" [level=2] [ref=e45]
+          - generic [ref=e46]:
+            - img
+            - textbox "Search content..." [ref=e47]
+        - generic [ref=e48]:
+          - button "LinkedIn EDU" [ref=e49] [cursor=pointer]:
+            - img [ref=e50]
+            - text: LinkedIn EDU
+          - button "X/Twitter EDU" [ref=e54] [cursor=pointer]:
+            - img [ref=e55]
+            - text: X/Twitter EDU
+          - button "Instagram EDU" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - text: Instagram EDU
+          - button "Threads EDU" [ref=e61] [cursor=pointer]:
+            - img [ref=e62]
+            - text: Threads EDU
+          - button "TikTok EDU" [ref=e65] [cursor=pointer]:
+            - img [ref=e66]
+            - text: TikTok EDU
+          - button "YouTube EDU" [ref=e70] [cursor=pointer]:
+            - img [ref=e71]
+            - text: YouTube EDU
+          - button "Reddit EDU" [ref=e74] [cursor=pointer]:
+            - img [ref=e75]
+            - text: Reddit EDU
+          - button "Quick Summaries" [ref=e78] [cursor=pointer]:
+            - img [ref=e79]
+            - text: Quick Summaries

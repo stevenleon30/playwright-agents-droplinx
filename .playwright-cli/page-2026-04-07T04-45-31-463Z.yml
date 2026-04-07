@@ -1,0 +1,157 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=e202]:
+    - navigation [ref=e203]:
+      - button "DropLinx DropLinx" [ref=e204] [cursor=pointer]:
+        - img "DropLinx" [ref=e205]
+        - generic [ref=e206]: DropLinx
+      - generic [ref=e207]:
+        - button "Toggle theme" [ref=e208] [cursor=pointer]:
+          - img [ref=e209]
+        - button "Sign Out" [ref=e211] [cursor=pointer]:
+          - img [ref=e212]
+          - generic [ref=e215]: Sign Out
+    - main [ref=e216]:
+      - generic [ref=e906]:
+        - generic [ref=e908]:
+          - progressbar [ref=e909]
+          - generic [ref=e911]: 55%
+        - button "Back" [ref=e912] [cursor=pointer]:
+          - img [ref=e913]
+          - text: Back
+        - generic [ref=e915]:
+          - generic [ref=e916]:
+            - paragraph [ref=e917]:
+              - text: 🎓 5-Minute Mini Course
+              - generic [ref=e918]:
+                - img [ref=e919]
+                - text: 2 min read
+            - heading "The Enduring Appeal of 'Never Gonna Give You Up'" [level=1] [ref=e922]
+            - paragraph [ref=e923]:
+              - img [ref=e924]
+              - text: "Source: youtube.com"
+            - link "View Original Post" [ref=e927] [cursor=pointer]:
+              - /url: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+              - img [ref=e928]
+              - text: View Original Post
+          - generic [ref=e932]:
+            - button "Unlike" [ref=e933] [cursor=pointer]:
+              - img [ref=e934]
+            - generic [ref=e936]:
+              - button "Share" [ref=e938] [cursor=pointer]:
+                - img [ref=e939]
+                - text: Share
+              - button "Copy" [ref=e945] [cursor=pointer]:
+                - img [ref=e946]
+                - text: Copy
+        - generic [ref=e949]:
+          - generic [ref=e950]:
+            - generic [ref=e951]: Educational
+            - generic [ref=e952]:
+              - img [ref=e953]
+              - generic [ref=e958]: "85"
+          - generic [ref=e959]:
+            - generic [ref=e960]: "#PopCulture"
+            - generic [ref=e961]: "#MusicHistory"
+            - generic [ref=e962]: "#InternetMemes"
+            - generic [ref=e963]: "#NostalgiaMarketing"
+            - generic [ref=e964]: "#ContentLongevity"
+        - iframe [ref=e969]:
+          - generic [active] [ref=f3e1]:
+            - generic "YouTube Video Player" [ref=f3e3]
+            - generic [ref=f3e5]:
+              - generic:
+                - generic:
+                  - button "Play video" [ref=f3e10] [cursor=pointer]:
+                    - generic [ref=f3e13]:
+                      - img
+                  - button "Hide player controls" [ref=f3e14] [cursor=pointer]
+                  - generic [ref=f3e16]:
+                    - generic [ref=f3e21]:
+                      - generic [ref=f3e22]:
+                        - link "Rick Astley - Never Gonna Give You Up (Official Video) (4K Remaster)" [ref=f3e23] [cursor=pointer]:
+                          - /url: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+                        - link "Rick Astley" [ref=f3e24] [cursor=pointer]:
+                          - /url: /channel/UCuAXFkgsw1L7xaCfnd5JJOw
+                          - generic [ref=f3e25]: Rick Astley
+                      - generic [ref=f3e26]:
+                        - button [ref=f3e27] [cursor=pointer]
+                        - generic [ref=f3e29]:
+                          - generic: Rick Astley
+                          - generic: 4.48M subscribers
+                    - generic [ref=f3e30]:
+                      - button "Share" [ref=f3e33] [cursor=pointer]:
+                        - generic [ref=f3e37]:
+                          - img
+                      - link "Watch on YouTube" [ref=f3e44] [cursor=pointer]:
+                        - /url: https://www.youtube.com/watch?v=dQw4w9WgXcQ
+                        - generic [ref=f3e47]:
+                          - text: Watch on
+                          - img [ref=f3e49]:
+                            - generic [ref=f3e51]:
+                              - img
+        - generic [ref=e970]:
+          - generic [ref=e971]:
+            - generic [ref=e972]:
+              - generic [ref=e973]: "1"
+              - heading "The 80s Pop Phenomenon" [level=2] [ref=e974]
+            - paragraph [ref=e975]: Rick Astley's 'Never Gonna Give You Up' defined an era with its infectious synth-pop sound and distinctive vocals. Released in 1987, it quickly became a global chart-topper.
+          - generic [ref=e976]:
+            - generic [ref=e977]:
+              - generic [ref=e978]: "2"
+              - heading "From Hit Song to Internet Meme" [level=2] [ref=e979]
+            - paragraph [ref=e980]: Decades after its release, the song found a new life as the 'Rickroll' internet meme. This unexpected resurgence introduced it to a new generation, solidifying its place in pop culture history.
+          - generic [ref=e981]:
+            - generic [ref=e982]:
+              - generic [ref=e983]: "3"
+              - heading "The Power of Nostalgia and Virality" [level=2] [ref=e984]
+            - paragraph [ref=e985]: The song's journey highlights how classic content can be recontextualized and achieve viral status. It taps into both nostalgic fondness and the novelty of internet humor, proving timeless appeal.
+          - generic [ref=e986]:
+            - generic [ref=e987]:
+              - generic [ref=e988]: "4"
+              - heading "Production and Remastering for Modern Audiences" [level=2] [ref=e989]
+            - paragraph [ref=e990]: The 4K remaster showcases efforts to update iconic content for contemporary viewing standards. This enhances the original experience while preserving its classic charm for a new age.
+          - generic [ref=e991]:
+            - generic [ref=e992]:
+              - generic [ref=e993]: "5"
+              - heading "Cultural Impact and Legacy" [level=2] [ref=e994]
+            - paragraph [ref=e995]: Beyond simple entertainment, 'Never Gonna Give You Up' demonstrates how a piece of art can evolve culturally. It's a testament to enduring melody and the unpredictable nature of digital trends.
+        - generic [ref=e996]:
+          - generic [ref=e997]:
+            - img [ref=e998]
+            - heading "Top 3 Comments" [level=2] [ref=e1000]
+          - generic [ref=e1001]:
+            - generic [ref=e1002]:
+              - generic [ref=e1003]: AJ
+              - generic [ref=e1004]:
+                - paragraph [ref=e1005]: AJ
+                - paragraph [ref=e1006]: It's wild how a song from the 80s can still be so relevant and loved today. Proof of great songwriting!
+            - generic [ref=e1007]:
+              - generic [ref=e1008]: LM
+              - generic [ref=e1009]:
+                - paragraph [ref=e1010]: LM
+                - paragraph [ref=e1011]: The Rickroll meme honestly made me appreciate the song even more. It's genuinely a bop.
+            - generic [ref=e1012]:
+              - generic [ref=e1013]: RS
+              - generic [ref=e1014]:
+                - paragraph [ref=e1015]: RS
+                - paragraph [ref=e1016]: This remaster makes it sound even better! It's incredible how clear the vocals and instruments are now.
+        - generic [ref=e1017]:
+          - generic [ref=e1018]:
+            - img [ref=e1019]
+            - heading "Key Takeaways" [level=2] [ref=e1021]
+          - list [ref=e1022]:
+            - listitem [ref=e1023]:
+              - generic [ref=e1025]: "Leverage nostalgia: Classic content can be reinvented for new audiences."
+            - listitem [ref=e1026]:
+              - generic [ref=e1028]: "Embrace internet culture: Unexpected virality can breathe new life into existing assets."
+            - listitem [ref=e1029]:
+              - generic [ref=e1031]: "Invest in quality: High-definition remasters can extend the lifespan and appeal of digital media."
+            - listitem [ref=e1032]:
+              - generic [ref=e1034]: "Understand audience evolution: Content's meaning can shift and adapt over time."
+            - listitem [ref=e1035]:
+              - generic [ref=e1037]: "Foster community engagement: Memes and shared experiences build deeper connections."
+            - listitem [ref=e1038]:
+              - generic [ref=e1040]: "Prioritize timeless hooks: Melodic or conceptual catchiness ensures long-term resonance."

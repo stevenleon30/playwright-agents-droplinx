@@ -1,0 +1,202 @@
+- generic [ref=e2]:
+  - region "Notifications (F8)":
+    - list
+  - region "Notifications alt+T"
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - button "DropLinx DropLinx" [ref=e5] [cursor=pointer]:
+        - img "DropLinx" [ref=e6]
+        - generic [ref=e7]: DropLinx
+      - generic [ref=e8]:
+        - button "Toggle theme" [ref=e9] [cursor=pointer]:
+          - img [ref=e10]
+        - button "Sign Out" [ref=e12] [cursor=pointer]:
+          - img [ref=e13]
+          - generic [ref=e16]: Sign Out
+    - main [ref=e17]:
+      - generic [ref=e18]:
+        - generic [ref=e19]:
+          - heading "Turn any post into a course in seconds" [level=1] [ref=e20]
+          - paragraph [ref=e21]: Paste a link from LinkedIn, X, Instagram, Threads, TikTok, YouTube or Reddit and get instant structured learning.
+          - generic [ref=e22]: 🚀 Currently in Beta — Free & Unlimited
+        - generic [ref=e26]:
+          - img [ref=e27]
+          - textbox "Paste a link to learn from it instantly…" [ref=e30]: https://www.bbc.com/news
+          - button "Go" [ref=e31] [cursor=pointer]
+        - generic [ref=e220]:
+          - paragraph [ref=e221]: "Choose your learning format:"
+          - generic [ref=e222]:
+            - button "5-Minute Mini Course Structured learning with sections, comments & takeaways" [ref=e223] [cursor=pointer]:
+              - generic [ref=e224]:
+                - img [ref=e226]
+                - heading "5-Minute Mini Course" [level=3] [ref=e229]
+              - paragraph [ref=e230]: Structured learning with sections, comments & takeaways
+            - button "Super Summary Fast, punchy overview in under 250 characters" [active] [ref=e231] [cursor=pointer]:
+              - generic [ref=e232]:
+                - img [ref=e234]
+                - heading "Super Summary" [level=3] [ref=e236]
+              - paragraph [ref=e237]: Fast, punchy overview in under 250 characters
+          - button "Generate Summary →" [ref=e239] [cursor=pointer]
+        - generic [ref=e32]:
+          - generic [ref=e33]: LinkedIn
+          - generic [ref=e34]: X / Twitter
+          - generic [ref=e35]: Instagram
+          - generic [ref=e36]: Threads
+          - generic [ref=e37]: TikTok
+          - generic [ref=e38]: YouTube
+          - generic [ref=e39]: Reddit
+      - generic [ref=e40]:
+        - generic [ref=e41]:
+          - generic [ref=e42]:
+            - img [ref=e43]
+            - heading "Content Library" [level=2] [ref=e45]
+          - generic [ref=e46]:
+            - img
+            - textbox "Search content..." [ref=e47]
+        - generic [ref=e48]:
+          - button "LinkedIn EDU" [ref=e49] [cursor=pointer]:
+            - img [ref=e50]
+            - text: LinkedIn EDU
+          - button "X/Twitter EDU" [ref=e54] [cursor=pointer]:
+            - img [ref=e55]
+            - text: X/Twitter EDU
+          - button "Instagram EDU" [ref=e57] [cursor=pointer]:
+            - img [ref=e58]
+            - text: Instagram EDU
+          - button "Threads EDU" [ref=e61] [cursor=pointer]:
+            - img [ref=e62]
+            - text: Threads EDU
+          - button "TikTok EDU" [ref=e65] [cursor=pointer]:
+            - img [ref=e66]
+            - text: TikTok EDU
+          - button "YouTube EDU" [ref=e70] [cursor=pointer]:
+            - img [ref=e71]
+            - text: YouTube EDU
+          - button "Reddit EDU" [ref=e74] [cursor=pointer]:
+            - img [ref=e75]
+            - text: Reddit EDU
+          - button "Quick Summaries" [ref=e78] [cursor=pointer]:
+            - img [ref=e79]
+            - text: Quick Summaries
+        - generic [ref=e84]:
+          - button "All Tags" [ref=e85] [cursor=pointer]
+          - button "#AIInnovation" [ref=e86] [cursor=pointer]
+          - button "#AIagents" [ref=e87] [cursor=pointer]
+          - button "#AutonomousAI" [ref=e88] [cursor=pointer]
+          - button "#Barbados" [ref=e89] [cursor=pointer]
+          - button "#BuildingInPublic" [ref=e90] [cursor=pointer]
+          - button "#CareerDevelopment" [ref=e91] [cursor=pointer]
+          - button "#CareerGrowth" [ref=e92] [cursor=pointer]
+          - button "#ChildhoodEquity" [ref=e93] [cursor=pointer]
+          - button "#CommunityBuilding" [ref=e94] [cursor=pointer]
+          - button "#ContentLongevity" [ref=e95] [cursor=pointer]
+          - button "#ContentMarketing" [ref=e96] [cursor=pointer]
+          - button "#DigitalDivide" [ref=e97] [cursor=pointer]
+          - button "#DigitalMarketing" [ref=e98] [cursor=pointer]
+          - button "#DiversityInSTEM" [ref=e99] [cursor=pointer]
+          - button "#EconomicDevelopment" [ref=e100] [cursor=pointer]
+          - button "#Engagement" [ref=e101] [cursor=pointer]
+          - button "#Entrepreneurship" [ref=e102] [cursor=pointer]
+          - button "#Fundraising" [ref=e103] [cursor=pointer]
+          - button "#FutureOfWork" [ref=e104] [cursor=pointer]
+          - button "#GrowthHacking" [ref=e105] [cursor=pointer]
+          - button "#Hiring" [ref=e106] [cursor=pointer]
+          - button "#Innovation" [ref=e107] [cursor=pointer]
+          - button "#InternetMemes" [ref=e108] [cursor=pointer]
+          - button "#InvestorRelations" [ref=e109] [cursor=pointer]
+          - button "#LinkedInTips" [ref=e110] [cursor=pointer]
+          - button "#MarketingStrategy" [ref=e111] [cursor=pointer]
+          - button "#Mentorship" [ref=e112] [cursor=pointer]
+          - button "#MusicHistory" [ref=e113] [cursor=pointer]
+          - button "#Networking" [ref=e114] [cursor=pointer]
+          - button "#NoCode" [ref=e115] [cursor=pointer]
+          - button "#NostalgiaMarketing" [ref=e116] [cursor=pointer]
+          - button "#OpenClaw" [ref=e117] [cursor=pointer]
+          - button "#PopCulture" [ref=e118] [cursor=pointer]
+          - button "#ProductLaunch" [ref=e119] [cursor=pointer]
+          - button "#ProfessionalDevelopment" [ref=e120] [cursor=pointer]
+          - button "#PublicPolicy" [ref=e121] [cursor=pointer]
+          - button "#RemoteJobs" [ref=e122] [cursor=pointer]
+          - button "#STEM" [ref=e123] [cursor=pointer]
+          - button "#STEMEducation" [ref=e124] [cursor=pointer]
+          - button "#SocialImpact" [ref=e125] [cursor=pointer]
+          - button "#SocialJustice" [ref=e126] [cursor=pointer]
+          - button "#SocialMediaStrategy" [ref=e127] [cursor=pointer]
+          - button "#SocialSelling" [ref=e128] [cursor=pointer]
+          - button "#SouthAfrica" [ref=e129] [cursor=pointer]
+          - button "#StartupFunding" [ref=e130] [cursor=pointer]
+          - button "#StartupLaunch" [ref=e131] [cursor=pointer]
+          - button "#TechJobs" [ref=e132] [cursor=pointer]
+          - button "#VentureCapital" [ref=e133] [cursor=pointer]
+          - button "#VideoConferencing" [ref=e134] [cursor=pointer]
+          - button "#WealthFund" [ref=e135] [cursor=pointer]
+          - button "#WorkFromHome" [ref=e136] [cursor=pointer]
+          - button "#YouthEmpowerment" [ref=e137] [cursor=pointer]
+          - button "#YouthInnovation" [ref=e138] [cursor=pointer]
+        - generic [ref=e139]:
+          - button "🎓 Mini Course Top Companies Hiring for 100% Remote Roles 4/6/2026" [ref=e140] [cursor=pointer]:
+            - generic [ref=e141]:
+              - generic [ref=e142]:
+                - text: 🎓 Mini Course
+                - heading "Top Companies Hiring for 100% Remote Roles" [level=3] [ref=e143]
+                - paragraph [ref=e144]: 4/6/2026
+              - generic [ref=e145]:
+                - button "Delete" [ref=e146]:
+                  - img [ref=e147]
+                - img [ref=e150]
+          - 'button "🎓 Mini Course Barbados'' Child Wealth Fund: A Bold Investment in Future Generations 4/6/2026" [ref=e152] [cursor=pointer]':
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - text: 🎓 Mini Course
+                - 'heading "Barbados'' Child Wealth Fund: A Bold Investment in Future Generations" [level=3] [ref=e155]'
+                - paragraph [ref=e156]: 4/6/2026
+              - generic [ref=e157]:
+                - button "Delete" [ref=e158]:
+                  - img [ref=e159]
+                - img [ref=e162]
+          - 'button "🎓 Mini Course Unlocking LinkedIn: Navigating Activity & Engagement 4/6/2026" [ref=e164] [cursor=pointer]':
+            - generic [ref=e165]:
+              - generic [ref=e166]:
+                - text: 🎓 Mini Course
+                - 'heading "Unlocking LinkedIn: Navigating Activity & Engagement" [level=3] [ref=e167]'
+                - paragraph [ref=e168]: 4/6/2026
+              - generic [ref=e169]:
+                - button "Delete" [ref=e170]:
+                  - img [ref=e171]
+                - img [ref=e174]
+          - 'button "🎓 Mini Course AI Agents on Video Calls: The Future of Interaction? 4/6/2026" [ref=e176] [cursor=pointer]':
+            - generic [ref=e177]:
+              - generic [ref=e178]:
+                - text: 🎓 Mini Course
+                - 'heading "AI Agents on Video Calls: The Future of Interaction?" [level=3] [ref=e179]'
+                - paragraph [ref=e180]: 4/6/2026
+              - generic [ref=e181]:
+                - button "Delete" [ref=e182]:
+                  - img [ref=e183]
+                - img [ref=e186]
+          - 'button "🎓 Mini Course Unlocking Funding: 13 Investors to Connect With Now 4/6/2026" [ref=e188] [cursor=pointer]':
+            - generic [ref=e189]:
+              - generic [ref=e190]:
+                - text: 🎓 Mini Course
+                - 'heading "Unlocking Funding: 13 Investors to Connect With Now" [level=3] [ref=e191]'
+                - paragraph [ref=e192]: 4/6/2026
+              - generic [ref=e193]:
+                - button "Delete" [ref=e194]:
+                  - img [ref=e195]
+                - img [ref=e198]
+          - button "🎓 Mini Course Decoding the Art of Social Media Engagement 4/6/2026" [ref=e200] [cursor=pointer]:
+            - generic [ref=e201]:
+              - generic [ref=e202]:
+                - text: 🎓 Mini Course
+                - heading "Decoding the Art of Social Media Engagement" [level=3] [ref=e203]
+                - paragraph [ref=e204]: 4/6/2026
+              - generic [ref=e205]:
+                - button "Delete" [ref=e206]:
+                  - img [ref=e207]
+                - img [ref=e210]
+        - generic [ref=e212]:
+          - button [disabled] [ref=e213]:
+            - img [ref=e214]
+          - generic [ref=e216]: 1 / 2
+          - button [ref=e217] [cursor=pointer]:
+            - img [ref=e218]
